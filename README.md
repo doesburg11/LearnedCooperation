@@ -37,6 +37,22 @@ Working rule:
 - when the website explanations change there, keep them faithful to the Python
   implementation and reported outputs here
 
+## Success Levels
+
+From 2026-12-19 cooperation results across the cooperation repositories are graded by the two parts of the question
+"when does cooperation arise, and when does it last?" (full definitions: [research framework](https://github.com/doesburg11/PredPreyGrass/blob/main/RESEARCH_FRAMEWORK.md)). For learning:
+
+- **Initiation** (does the cooperative act occur at all?) is a real question here, but a precondition, not a level.
+- **Level 3, arises:** cooperation rises from a low start above a same-batch control in which cooperating gives no
+  extra benefit.
+- **Level 2, lasts:** once cooperation is common, a deviating policy (a fixed defector, and an exploiter trained against
+  the cooperators) earns no more than a cooperative one, and cooperation holds or recovers.
+- **Level 1, arises and lasts (the target):** both, in the same setting, while fixed defectors and trained exploiters
+  keep being introduced during training, while cooperation is still rising, and cooperation holds at the end.
+
+A second label says whether there was a dilemma; mutual benefit counts but is the easy case. The study below predates
+the framework and is not re-graded here.
+
 ## Environment and MARL Setup
 
 - Environment class: `envs/repeated_prisoners_dilemma_env.py`
